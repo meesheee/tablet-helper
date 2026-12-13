@@ -136,6 +136,12 @@
         font-size:1.25rem;
       }
       .home-note strong{ display:block; font-size:1.4rem; margin-bottom:.3rem; }
+      .version-line{
+        margin:1.4rem 0 0;
+        text-align:center;
+        font-size:1rem;
+        color:var(--ink-soft);
+      }
 
       /* ---------- Detail views ---------- */
       .view[hidden]{ display:none; }
@@ -421,7 +427,7 @@
             <span class="icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none"><path d="M9 18.5a3 3 0 1 1-2-2.8V5.2c0-.6.4-1.1 1-1.3l9-2.4c.8-.2 1.5.4 1.5 1.2v12.6a3 3 0 1 1-2-2.8V6.1L9 8.2v10.3z" fill="#fff"/></svg>
             </span>
-            <span><span class="tile-name">Listen to Music</span><span class="tile-hint">Your Spotify playlist</span></span>
+            <span><span class="tile-name">Listen to Music</span><span class="tile-hint">Your Spotify playlist — opens in one tap</span></span>
           </button>
 
           <button class="tile tile-game" type="button" data-goto="view-game">
@@ -433,7 +439,7 @@
 
           <a class="tile tile-facebook" href="https://www.facebook.com/" target="_blank" rel="noopener">
             <span class="icon" aria-hidden="true"><span class="fb-f">f</span></span>
-            <span><span class="tile-name">Facebook</span><span class="tile-hint">See family photos and messages</span></span>
+            <span><span class="tile-name">Facebook</span><span class="tile-hint">Opens in one tap. Family photos and messages</span></span>
           </a>
 
           <button class="tile tile-basics" type="button" data-goto="view-basics">
@@ -448,29 +454,31 @@
           <strong>Home button</strong>
           The <strong style="display:inline;font-size:inherit;">“Home”</strong> button in the bottom corner returns to this page.
         </div>
+
+        <p class="version-line">Tablet Helper v2</p>
       </section>
 
       <!-- ============ MOVIE ============ -->
       <section class="view" id="view-movie" aria-label="Watch a movie" hidden>
         <button class="back-btn" type="button" data-goto="view-home">← Back to Start</button>
         <h2>Watch TV &amp; Movies</h2>
-        <p class="lead">Tap the big red button and TVMate Pro opens.</p>
-
-        <a class="big-link link-tv" href="intent://launch#Intent;package=com.tvmate.pro;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;end" aria-label="Open the TVMate Pro app">
-          <span>Open TVMate Pro<span class="sub">Tap here and the app opens</span></span>
-          <span class="arrow" aria-hidden="true">→</span>
-        </a>
+        <p class="lead">TVMate Pro is on the tablet's home screen.</p>
 
         <div class="app-card tv-app">
-          <h3>How to open it</h3>
+          <h3>How to open TVMate Pro</h3>
           <ol>
-            <li>Tap the big red <strong>Open TVMate Pro</strong> button above, and TVMate Pro opens.</li>
+            <li>Tap the <strong>Home</strong> button (the little circle at the bottom).</li>
+            <li>Tap the <strong>TVMate Pro</strong> icon on the home screen.</li>
             <li>Wait a moment while it opens, then tap the channel or show you want to watch.</li>
-            <li>To come back here later, press the tablet's <strong>Home</strong> button and tap <strong>Tablet Helper</strong>.</li>
           </ol>
-          <p style="margin-top:.9rem;">You can also open TVMate Pro from the tablet's home screen: press <strong>Home</strong>, then tap the <strong>TVMate Pro</strong> picture.</p>
+          <p style="margin-top:.9rem;">To come back here later, tap the <strong>Home</strong> button, then tap <strong>Tablet Helper</strong>.</p>
           <p class="setup-link">Setup — if TVMate Pro isn't on this tablet yet: <a href="https://play.google.com/store/apps/details?id=com.tvmate.pro" target="_blank" rel="noopener">TVMate Pro on Google Play</a></p>
         </div>
+
+        <a class="big-link link-tv" href="intent://launch#Intent;package=com.tvmate.pro;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;end" aria-label="Open TVMate Pro from here, in two taps">
+          <span>Or open it from here (two taps)<span class="sub">1. Tap this button. &nbsp;2. Tap <strong>Open</strong> on the next screen.</span></span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
 
         <h3 class="section-title">More to watch</h3>
         <a class="big-link link-youtube" href="https://www.youtube.com" target="_blank" rel="noopener">
@@ -504,25 +512,25 @@
       <section class="view" id="view-color" aria-label="Color a picture" hidden>
         <button class="back-btn" type="button" data-goto="view-home">← Back to Start</button>
         <h2>Color a Picture</h2>
-        <p class="lead">Tap the big purple button and Calma Color opens.</p>
-
-        <a class="big-link link-color" href="intent://launch#Intent;package=com.calma.calma_color;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;end" aria-label="Open the Calma Color app">
-          <span>Open Calma Color<span class="sub">Tap here and the app opens</span></span>
-          <span class="arrow" aria-hidden="true">→</span>
-        </a>
+        <p class="lead">Calma Color is on the tablet's home screen.</p>
 
         <div class="app-card color-app">
-          <h3>How to open it</h3>
+          <h3>How to open Calma Color</h3>
           <ol>
-            <li>Tap the big purple <strong>Open Calma Color</strong> button above, and Calma Color opens.</li>
+            <li>Tap the <strong>Home</strong> button (the little circle at the bottom).</li>
+            <li>Tap the <strong>Calma Color</strong> icon on the home screen.</li>
             <li>Wait a moment while it opens, then tap a picture you like.</li>
             <li>Tap a color, then tap part of the picture to fill it in.</li>
-            <li>To come back here later, press the tablet's <strong>Home</strong> button and tap <strong>Tablet Helper</strong>.</li>
           </ol>
-          <p style="margin-top:.9rem;">You can also open Calma Color from the tablet's home screen: press <strong>Home</strong>, then tap the <strong>Calma Color</strong> picture.</p>
-          <p style="margin-top:.9rem;">If Calma Color ever asks you to <strong>pay</strong> or <strong>sign in</strong>, don't type anything. Press <strong>Home</strong> to leave the app.</p>
+          <p style="margin-top:.9rem;">To come back here later, tap the <strong>Home</strong> button, then tap <strong>Tablet Helper</strong>.</p>
+          <p style="margin-top:.9rem;">If Calma Color ever asks you to <strong>pay</strong> or <strong>sign in</strong>, don't type anything. Tap <strong>Home</strong> to leave the app.</p>
           <p class="setup-link">Setup — if Calma Color isn't on this tablet yet: <a href="https://play.google.com/store/apps/details?id=com.calma.calma_color" target="_blank" rel="noopener">Calma Color on Google Play</a></p>
         </div>
+
+        <a class="big-link link-color" href="intent://launch#Intent;package=com.calma.calma_color;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;end" aria-label="Open Calma Color from here, in two taps">
+          <span>Or open it from here (two taps)<span class="sub">1. Tap this button. &nbsp;2. Tap <strong>Open</strong> on the next screen.</span></span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
 
         <div class="bottom-back"><button class="back-btn" type="button" data-goto="view-home">← Back to Start</button></div>
       </section>
@@ -531,17 +539,17 @@
       <section class="view" id="view-music" aria-label="Listen to music" hidden>
         <button class="back-btn" type="button" data-goto="view-home">← Back to Start</button>
         <h2>Listen to Music</h2>
-        <p class="lead">Tap the big green button to open the Spotify playlist.</p>
+        <p class="lead">Tap the big green button. Spotify opens directly, in one tap.</p>
 
         <a class="big-link link-spotify" href="https://open.spotify.com/playlist/6saV3YulpXq8XRNuskoJK4" target="_blank" rel="noopener">
-          <span>Playlist on Spotify<span class="sub">Tap to listen</span></span>
+          <span>Playlist on Spotify<span class="sub">Opens directly in one tap</span></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
 
         <div class="steps" style="margin-top:1.4rem;">
           <h3>How to listen on Spotify, step by step</h3>
           <ol>
-            <li>Tap the big green <strong>Playlist on Spotify</strong> button above.</li>
+            <li>Tap the big green <strong>Playlist on Spotify</strong> button above. It opens directly, in one tap.</li>
             <li>The playlist opens with the songs listed.</li>
             <li>Tap the big triangle (▶) — that means “play” — or tap any song in the list to hear that one.</li>
             <li>To stop the music, tap the two lines (pause).</li>
@@ -564,23 +572,23 @@
       <section class="view" id="view-game" aria-label="Play a game" hidden>
         <button class="back-btn" type="button" data-goto="view-home">← Back to Start</button>
         <h2>Play a Game</h2>
-        <p class="lead">Tap the big green button and Offline Games opens. Or play the matching game below.</p>
-
-        <a class="big-link link-game" href="intent://launch#Intent;package=com.media720.games2020;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;end" aria-label="Open the Offline Games app">
-          <span>Open Offline Games<span class="sub">Tap here and the app opens</span></span>
-          <span class="arrow" aria-hidden="true">→</span>
-        </a>
+        <p class="lead">Offline Games is on the tablet's home screen. Or play the matching game below.</p>
 
         <div class="app-card game-app">
-          <h3>How to open it</h3>
+          <h3>How to open Offline Games</h3>
           <ol>
-            <li>Tap the big green <strong>Open Offline Games</strong> button above, and Offline Games opens.</li>
+            <li>Tap the <strong>Home</strong> button (the little circle at the bottom).</li>
+            <li>Tap the <strong>Offline Games</strong> icon on the home screen.</li>
             <li>Tap the game you want to play.</li>
-            <li>To come back here later, press the tablet's <strong>Home</strong> button and tap <strong>Tablet Helper</strong>.</li>
           </ol>
-          <p style="margin-top:.9rem;">You can also open Offline Games from the tablet's home screen: press <strong>Home</strong>, then tap the <strong>Offline Games</strong> picture.</p>
+          <p style="margin-top:.9rem;">To come back here later, tap the <strong>Home</strong> button, then tap <strong>Tablet Helper</strong>.</p>
           <p class="setup-link">Setup — if Offline Games isn't on this tablet yet: <a href="https://play.google.com/store/apps/details?id=com.media720.games2020" target="_blank" rel="noopener">Offline Games on Google Play</a></p>
         </div>
+
+        <a class="big-link link-game" href="intent://launch#Intent;package=com.media720.games2020;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;end" aria-label="Open Offline Games from here, in two taps">
+          <span>Or open it from here (two taps)<span class="sub">1. Tap this button. &nbsp;2. Tap <strong>Open</strong> on the next screen.</span></span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
 
         <h3 class="section-title">Or play right here: Find the Pairs</h3>
         <p class="lead">Tap a card to turn it over. Find the two cards that match.</p>
