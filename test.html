@@ -1,0 +1,9 @@
+<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Button test</title>
+<style>body{font-family:sans-serif;padding:20px}a{display:block;margin:14px 0;padding:22px;background:#17203a;color:#fff;border-radius:14px;font-size:22px;text-align:center;text-decoration:none}</style>
+<h2>Tap each TV button. Tell me which number opens TVMate Pro directly.</h2>
+<a href="intent://#Intent;package=com.tvmate.pro;end">1. Package only</a>
+<a href="intent://#Intent;action=android.intent.action.MAIN;package=com.tvmate.pro;end">2. MAIN + package</a>
+<a href="intent://launch#Intent;package=com.tvmate.pro;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;end">3. Launch + LAUNCHER</a>
+<a href="intent://#Intent;component=com.tvmate.pro/.MainActivity;end">4. MainActivity</a>
+<a href="intent://#Intent;component=com.tvmate.pro/com.tvmate.pro.MainActivity;end">5. Full MainActivity</a>
